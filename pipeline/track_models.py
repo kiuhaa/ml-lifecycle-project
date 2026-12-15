@@ -56,7 +56,7 @@ def log_experiment(name, model, train, eval_data, output_dir, lineage):
             "train_sha256": lineage["train_sha256"],
             "eval_sha256": lineage["eval_sha256"],
             "eval_version": "v1",
-            "command": "python -m pipeline.track_models",
+            "command": lineage.get("command", "python -m pipeline.track_models"),
         })
         mlflow.log_params({
             **model_parameters(model),

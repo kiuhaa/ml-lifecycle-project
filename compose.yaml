@@ -1,0 +1,70 @@
+services:
+  mlflow:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: it-ticket-service:0.1.0
+    command:
+      - mlflow
+      - server
+      - --backend-store-uri
+      - sqlite:////mlflow-state/mlflow.db
+      - --artifacts-destination
+      - /mlflow-state/artifacts
+      - --host
+      - 0.0.0.0
+      - --port
+      - "5000"
+    ports:
+      - "127.0.0.1:5001:5000"
+    volumes:
+      - mlflow_state:/mlflow-state
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:5000/health', timeout=5).close()"]
+      interval: 10s
+      timeout: 8s
+      retries: 20
+      start_period: 30s
+
+  airflow:
+    build:
+      context: .
+      dockerfile: Dockerfile.airflow
+    image: it-ticket-airflow:2.10.5
+    command: standalone
+    environment:
+      AIRFLOW__CORE__EXECUTOR: SequentialExecutor
+      AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+      AIRFLOW__CORE__DAGS_FOLDER: /workspace/dags
+      AIRFLOW__CORE__DAGS_ARE_PAUSED_AT_CREATION: "false"
+      MLFLOW_TRACKING_URI: http://mlflow:5000
+      PYTHONDONTWRITEBYTECODE: "1"
+      GIT_CONFIG_COUNT: "2"
+      GIT_CONFIG_KEY_0: safe.directory
+      GIT_CONFIG_VALUE_0: /workspace
+      GIT_CONFIG_KEY_1: core.autocrlf
+      GIT_CONFIG_VALUE_1: "true"
+    volumes:
+      - .:/workspace
+      - airflow_state:/opt/airflow
+    ports:
+      - "127.0.0.1:8080:8080"
+    depends_on:
+      mlflow:
+        condition: service_healthy
+
+  api:
+    image: it-ticket-service:0.1.0
+    profiles: ["api"]
+    environment:
+      MLFLOW_TRACKING_URI: http://mlflow:5000
+      MODEL_VERSION: "${MODEL_VERSION:-}"
+    ports:
+      - "127.0.0.1:8001:8000"
+    depends_on:
+      mlflow:
+        condition: service_healthy
+
+volumes:
+  mlflow_state:
+  airflow_state:

@@ -1,0 +1,14 @@
+.git
+.vscode
+.venv
+.env
+**/__pycache__
+**/*.pyc
+.pytest_cache
+artifacts/runtime
+mlruns
+mlartifacts
+**/*.db
+**/*.db-shm
+**/*.db-wal
+*.zip
