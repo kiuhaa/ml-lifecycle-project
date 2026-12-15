@@ -71,6 +71,9 @@ def create_app(model=None, metadata=None):
         start = perf_counter()
         request.state.request_id = str(uuid4())
         request.state.input_length = None
+        request.state.category = None
+        request.state.confidence = None
+        request.state.inference_ms = None
         status = 500
         try:
             response = await call_next(request)
@@ -82,11 +85,14 @@ def create_app(model=None, metadata=None):
             info = getattr(app.state, "metadata", {}) or {}
             logger.info(json.dumps({
                 "request_id": request.state.request_id,
-                "path": request.url.path,
+                "path": request.url.path if request.url.path in ("/predict", "/health", "/version", "/docs", "/openapi.json") else "/other",
                 "status": status,
                 "latency_ms": round((perf_counter() - start) * 1000, 3),
                 "model_version": info.get("model_version"),
                 "input_length": request.state.input_length,
+                "category": request.state.category,
+                "confidence": request.state.confidence,
+                "inference_ms": request.state.inference_ms,
             }, ensure_ascii=False))
 
     @app.exception_handler(RequestValidationError)
@@ -109,11 +115,16 @@ def create_app(model=None, metadata=None):
     @app.post("/predict", response_model=PredictResponse)
     def predict(payload: PredictRequest, request: Request):
         request.state.input_length = len(payload.text)
+        inference_start = perf_counter()
         try:
             category = str(app.state.model.predict([payload.text])[0])
             confidence = float(app.state.model.predict_proba([payload.text])[0].max())
         except Exception:
             raise HTTPException(status_code=503, detail="Ошибка классификации")
+        finally:
+            request.state.inference_ms = round((perf_counter() - inference_start) * 1000, 3)
+        request.state.category = category
+        request.state.confidence = confidence
         return PredictResponse(
             category=category, confidence=confidence,
             model_version=app.state.metadata["model_version"],
