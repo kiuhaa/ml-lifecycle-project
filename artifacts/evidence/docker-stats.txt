@@ -1,0 +1,2 @@
+CONTAINER ID   NAME                         CPU %     MEM USAGE / LIMIT   MEM %     NET I/O         BLOCK I/O    PIDS
+dacdfc1ee581   ml-lifecycle-project-api-1   0.14%     187.7MiB / 1GiB     18.33%    886kB / 370kB   0B / 418kB   65

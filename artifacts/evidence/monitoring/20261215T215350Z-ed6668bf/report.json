@@ -1,0 +1,29 @@
+{
+  "release": {
+    "model_name": "it-ticket-classifier",
+    "model_version": "2",
+    "run_id": "fa20280bab344b74b4da3999f3f74347"
+  },
+  "eval_sha256": "4e73d9014d3aa1dc2ebcd6bc1bf476d363c83e640be1fd2e99ea0fa4bc2428b2",
+  "requests": 20,
+  "status_counts": {
+    "200": 16,
+    "422": 4
+  },
+  "expected_invalid": 4,
+  "unexpected_statuses": 0,
+  "unexpected_error_rate": 0.0,
+  "correct_valid": 15,
+  "valid_count": 16,
+  "macro_f1": 0.9365079365079365,
+  "macro_f1_threshold": 0.75,
+  "latency_p50_ms": 1.222,
+  "latency_p95_ms": 1.55,
+  "p95_threshold_ms": 250.0,
+  "inference_p50_ms": 0.736,
+  "matched_request_logs": 20,
+  "version_consistent": true,
+  "invalid_no_inference": true,
+  "alerts": [],
+  "passed": true
+}

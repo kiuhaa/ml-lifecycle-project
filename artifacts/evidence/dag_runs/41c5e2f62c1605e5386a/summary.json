@@ -1,0 +1,43 @@
+{
+  "experiment_id": "1",
+  "experiment": "it-ticket-classification",
+  "lineage": {
+    "git_commit": "b89e46090e630e0d67116dc6fed4b8686788906c",
+    "git_dirty": false,
+    "train_sha256": "3d490e7e0be83e62be04a87bc2fea3504447e04ab3f095b291ae9b085ee91b0c",
+    "eval_sha256": "4e73d9014d3aa1dc2ebcd6bc1bf476d363c83e640be1fd2e99ea0fa4bc2428b2",
+    "f1_threshold": 0.75,
+    "python": "3.12.9",
+    "versions": {
+      "mlflow": "2.22.1",
+      "scikit-learn": "1.6.1",
+      "numpy": "1.26.4",
+      "pandas": "2.2.3",
+      "joblib": "1.4.2",
+      "SQLAlchemy": "2.0.41"
+    },
+    "seed": 42,
+    "train_count": 200,
+    "eval_valid_count": 16,
+    "command": "python -m pipeline.workflow evaluate"
+  },
+  "f1_threshold": 0.75,
+  "runs": [
+    {
+      "variant": "baseline",
+      "run_id": "e66730a9fc4e496a854510bf5e2d94ff",
+      "model_uri": "runs:/e66730a9fc4e496a854510bf5e2d94ff/model",
+      "accuracy": 0.75,
+      "macro_f1": 0.7476190476190475,
+      "f1_threshold_pass": false
+    },
+    {
+      "variant": "candidate",
+      "run_id": "01a612faff7b4112a41460e4ff73f7e1",
+      "model_uri": "runs:/01a612faff7b4112a41460e4ff73f7e1/model",
+      "accuracy": 0.9375,
+      "macro_f1": 0.9365079365079365,
+      "f1_threshold_pass": true
+    }
+  ]
+}

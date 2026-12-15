@@ -1,0 +1,17 @@
+{
+  "health": 200,
+  "version": {
+    "model_name": "it-ticket-classifier",
+    "model_version": "2",
+    "run_id": "fa20280bab344b74b4da3999f3f74347"
+  },
+  "prediction": {
+    "category": "network",
+    "confidence": 0.48972100092369847,
+    "model_version": "2",
+    "request_id": "8213e698-59dc-4c12-97a4-c440a4a8eac6"
+  },
+  "invalid_status": 422,
+  "passed": true
+}
+Smoke test: PASS

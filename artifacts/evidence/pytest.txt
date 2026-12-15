@@ -1,0 +1,27 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.16, pytest-8.3.5, pluggy-1.7.0 -- C:\Users\Admin\anaconda3\envs\ml-lifecycle\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\Admin\ml-lifecycle-project
+plugins: anyio-4.16.0
+collecting ... collected 8 items
+
+tests/test_api.py::ApiTests::test_health PASSED                          [ 12%]
+tests/test_api.py::ApiTests::test_invalid_input_never_calls_model PASSED [ 25%]
+tests/test_api.py::ApiTests::test_missing_field PASSED                   [ 37%]
+tests/test_api.py::ApiTests::test_no_raw_ticket_in_logs PASSED           [ 50%]
+tests/test_api.py::ApiTests::test_predict PASSED                         [ 62%]
+tests/test_api.py::ApiTests::test_version PASSED                         [ 75%]
+tests/test_quality_gate.py::QualityGateTests::test_baseline_is_blocked PASSED [ 87%]
+tests/test_quality_gate.py::QualityGateTests::test_candidate_passes_gate PASSED [100%]
+
+============================== warnings summary ===============================
+..\anaconda3\envs\ml-lifecycle\Lib\site-packages\starlette\testclient.py:37
+  C:\Users\Admin\anaconda3\envs\ml-lifecycle\Lib\site-packages\starlette\testclient.py:37: DeprecationWarning: The anyio.abc.BlockingPortal alias is deprecated, use anyio.from_thread.BlockingPortal instead.
+    _PortalFactoryType = typing.Callable[[], typing.ContextManager[anyio.abc.BlockingPortal]]
+
+tests/test_quality_gate.py::QualityGateTests::test_baseline_is_blocked
+  C:\Users\Admin\anaconda3\envs\ml-lifecycle\Lib\site-packages\sklearn\linear_model\_logistic.py:451: DeprecationWarning: scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.
+    opt_res = optimize.minimize(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 8 passed, 2 warnings in 1.48s ========================

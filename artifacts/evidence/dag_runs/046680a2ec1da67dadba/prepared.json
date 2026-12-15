@@ -1,0 +1,13 @@
+{
+  "variant": "candidate",
+  "inputs": {
+    "git_commit": "b89e46090e630e0d67116dc6fed4b8686788906c",
+    "git_dirty": false,
+    "train_sha256": "3d490e7e0be83e62be04a87bc2fea3504447e04ab3f095b291ae9b085ee91b0c",
+    "eval_sha256": "4e73d9014d3aa1dc2ebcd6bc1bf476d363c83e640be1fd2e99ea0fa4bc2428b2",
+    "f1_threshold": 0.75
+  },
+  "train_count": 200,
+  "eval_valid_count": 16,
+  "seed": 42
+}

@@ -1,4 +1,3 @@
-"""Проверка выпущенной модели, сбор безопасных логов и метрик."""
 import argparse
 import json
 import subprocess
@@ -15,7 +14,7 @@ from sklearn.metrics import f1_score
 
 from pipeline.train_models import ROOT, EVAL_PATH, LABELS, MIN_F1, sha256
 
-# Учебный ориентир для проверки локального сервиса.
+
 MAX_P95_MS = 250.0
 
 
@@ -60,7 +59,6 @@ def match_logs(log_text, results):
     ids = {item["request_id"] for item in results if item["request_id"]}
     logs = {}
     for line in log_text.splitlines():
-        # Docker/uvicorn добавляют к сообщению текстовый префикс.
         offset = line.find('{"request_id":')
         if offset == -1:
             continue
@@ -144,7 +142,6 @@ def main():
     parser.add_argument("--log-file", type=Path, help="Для проверки с локального uvicorn вместо Docker.")
     args = parser.parse_args()
     release, results = send_requests(args.url)
-    # Docker может записать последнюю строку с небольшой задержкой.
     for attempt in range(3):
         text = args.log_file.read_text(encoding="utf-8") if args.log_file else docker_logs()
         logs = match_logs(text, results)

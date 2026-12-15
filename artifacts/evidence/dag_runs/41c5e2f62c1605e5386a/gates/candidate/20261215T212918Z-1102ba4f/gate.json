@@ -1,0 +1,42 @@
+{
+  "gate_id": "20261215T212918Z-1102ba4f",
+  "variant": "candidate",
+  "run_id": "01a612faff7b4112a41460e4ff73f7e1",
+  "model_uri": "runs:/01a612faff7b4112a41460e4ff73f7e1/model",
+  "git_commit": "b89e46090e630e0d67116dc6fed4b8686788906c",
+  "train_sha256": "3d490e7e0be83e62be04a87bc2fea3504447e04ab3f095b291ae9b085ee91b0c",
+  "eval_sha256": "4e73d9014d3aa1dc2ebcd6bc1bf476d363c83e640be1fd2e99ea0fa4bc2428b2",
+  "accuracy": 0.9375,
+  "macro_f1": 0.9365079365079365,
+  "threshold": 0.75,
+  "f1_pass": true,
+  "invalid_pass": true,
+  "invalid_cases": [
+    {
+      "id": "eval-17",
+      "status": 422,
+      "inference_calls": 0,
+      "passed": true
+    },
+    {
+      "id": "eval-18",
+      "status": 422,
+      "inference_calls": 0,
+      "passed": true
+    },
+    {
+      "id": "eval-19",
+      "status": 422,
+      "inference_calls": 0,
+      "passed": true
+    },
+    {
+      "id": "eval-20",
+      "status": 422,
+      "inference_calls": 0,
+      "passed": true
+    }
+  ],
+  "valid_api_pass": true,
+  "passed": true
+}

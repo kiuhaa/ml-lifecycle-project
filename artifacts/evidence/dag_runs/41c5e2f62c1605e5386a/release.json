@@ -1,0 +1,8 @@
+{
+  "model_name": "it-ticket-classifier",
+  "model_version": "1",
+  "run_id": "01a612faff7b4112a41460e4ff73f7e1",
+  "alias": "champion",
+  "macro_f1": 0.9365079365079365,
+  "gate_id": "20261215T212918Z-1102ba4f"
+}

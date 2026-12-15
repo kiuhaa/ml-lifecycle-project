@@ -1,0 +1,202 @@
+[
+  {
+    "id": "eval-01",
+    "kind": "normal",
+    "expected_status": 200,
+    "expected_category": "network",
+    "status": 200,
+    "category": "network",
+    "response_version": "2",
+    "request_id": "3f76e918-6769-4a9f-955c-926168ba3f70"
+  },
+  {
+    "id": "eval-02",
+    "kind": "normal",
+    "expected_status": 200,
+    "expected_category": "network",
+    "status": 200,
+    "category": "network",
+    "response_version": "2",
+    "request_id": "582fe6f8-1a95-457e-909d-cb16d915825e"
+  },
+  {
+    "id": "eval-03",
+    "kind": "edge",
+    "expected_status": 200,
+    "expected_category": "network",
+    "status": 200,
+    "category": "network",
+    "response_version": "2",
+    "request_id": "0795b3de-4c72-472e-a029-669e476bda3e"
+  },
+  {
+    "id": "eval-04",
+    "kind": "edge",
+    "expected_status": 200,
+    "expected_category": "network",
+    "status": 200,
+    "category": "network",
+    "response_version": "2",
+    "request_id": "07fd426f-317f-45d1-9017-74f685fc3937"
+  },
+  {
+    "id": "eval-05",
+    "kind": "normal",
+    "expected_status": 200,
+    "expected_category": "access",
+    "status": 200,
+    "category": "access",
+    "response_version": "2",
+    "request_id": "f007d5cd-6c5e-4dee-8fb0-957beef68bd6"
+  },
+  {
+    "id": "eval-06",
+    "kind": "normal",
+    "expected_status": 200,
+    "expected_category": "access",
+    "status": 200,
+    "category": "access",
+    "response_version": "2",
+    "request_id": "0fe70db8-6529-4004-9850-a1d2c0582a8d"
+  },
+  {
+    "id": "eval-07",
+    "kind": "edge",
+    "expected_status": 200,
+    "expected_category": "access",
+    "status": 200,
+    "category": "network",
+    "response_version": "2",
+    "request_id": "290e052d-651b-400e-8de4-08e260de2d93"
+  },
+  {
+    "id": "eval-08",
+    "kind": "edge",
+    "expected_status": 200,
+    "expected_category": "access",
+    "status": 200,
+    "category": "access",
+    "response_version": "2",
+    "request_id": "78889cf8-24dd-4ff2-9ffd-c463a649ee44"
+  },
+  {
+    "id": "eval-09",
+    "kind": "normal",
+    "expected_status": 200,
+    "expected_category": "hardware",
+    "status": 200,
+    "category": "hardware",
+    "response_version": "2",
+    "request_id": "a4841b4e-d4d4-402c-ad8d-ea9a89b8e51f"
+  },
+  {
+    "id": "eval-10",
+    "kind": "normal",
+    "expected_status": 200,
+    "expected_category": "hardware",
+    "status": 200,
+    "category": "hardware",
+    "response_version": "2",
+    "request_id": "910c9063-6322-4888-bc8b-30a414c81bac"
+  },
+  {
+    "id": "eval-11",
+    "kind": "edge",
+    "expected_status": 200,
+    "expected_category": "hardware",
+    "status": 200,
+    "category": "hardware",
+    "response_version": "2",
+    "request_id": "50744d28-8b94-4067-a991-b94454e90257"
+  },
+  {
+    "id": "eval-12",
+    "kind": "edge",
+    "expected_status": 200,
+    "expected_category": "hardware",
+    "status": 200,
+    "category": "hardware",
+    "response_version": "2",
+    "request_id": "50cf4c7f-ac73-49aa-b318-f036073b94e6"
+  },
+  {
+    "id": "eval-13",
+    "kind": "normal",
+    "expected_status": 200,
+    "expected_category": "software",
+    "status": 200,
+    "category": "software",
+    "response_version": "2",
+    "request_id": "6a7941f6-9307-4001-9b48-d904d4bd888e"
+  },
+  {
+    "id": "eval-14",
+    "kind": "normal",
+    "expected_status": 200,
+    "expected_category": "software",
+    "status": 200,
+    "category": "software",
+    "response_version": "2",
+    "request_id": "473de5ee-e02e-4273-902b-b3fa57b4bdd6"
+  },
+  {
+    "id": "eval-15",
+    "kind": "edge",
+    "expected_status": 200,
+    "expected_category": "software",
+    "status": 200,
+    "category": "software",
+    "response_version": "2",
+    "request_id": "21aa695f-cf35-47b7-b428-3c67c65523a4"
+  },
+  {
+    "id": "eval-16",
+    "kind": "edge",
+    "expected_status": 200,
+    "expected_category": "software",
+    "status": 200,
+    "category": "software",
+    "response_version": "2",
+    "request_id": "7d9587c7-c71a-466d-808e-6440836f3e80"
+  },
+  {
+    "id": "eval-17",
+    "kind": "invalid",
+    "expected_status": 422,
+    "expected_category": null,
+    "status": 422,
+    "category": null,
+    "response_version": null,
+    "request_id": "9c3500e4-d971-40dd-82de-5fe806ea46bd"
+  },
+  {
+    "id": "eval-18",
+    "kind": "invalid",
+    "expected_status": 422,
+    "expected_category": null,
+    "status": 422,
+    "category": null,
+    "response_version": null,
+    "request_id": "245fa86f-9450-4e75-9731-9db8b5777128"
+  },
+  {
+    "id": "eval-19",
+    "kind": "invalid",
+    "expected_status": 422,
+    "expected_category": null,
+    "status": 422,
+    "category": null,
+    "response_version": null,
+    "request_id": "7973c57a-2059-4065-a1c6-5cd2b2854110"
+  },
+  {
+    "id": "eval-20",
+    "kind": "invalid",
+    "expected_status": 422,
+    "expected_category": null,
+    "status": 422,
+    "category": null,
+    "response_version": null,
+    "request_id": "2845b167-bd55-46a5-9bff-c05761cb5d1d"
+  }
+]
