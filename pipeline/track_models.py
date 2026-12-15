@@ -10,6 +10,8 @@ from pathlib import Path
 from uuid import uuid4
 
 import mlflow
+import numpy as np
+from mlflow.models import infer_signature
 import mlflow.sklearn
 
 from pipeline.train_models import (
@@ -90,10 +92,13 @@ def log_experiment(name, model, train, eval_data, output_dir, lineage):
             "mlflow", "scikit-learn", "numpy", "pandas", "joblib", "scipy",
             "cloudpickle", "threadpoolctl",
         ]
+        example = np.array(["Не работает корпоративный VPN"], dtype=str)
+        signature = infer_signature(example, model.predict(example).astype(str))
         mlflow.sklearn.log_model(
             model,
             artifact_path="model",
-            input_example=["Не работает корпоративный VPN"],
+            signature=signature,
+            input_example=example,
             pip_requirements=[f"{pkg}=={version(pkg)}" for pkg in model_dependencies],
         )
         run_id = run.info.run_id
