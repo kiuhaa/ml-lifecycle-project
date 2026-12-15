@@ -1,0 +1,20 @@
+{"id": "eval-01", "kind": "normal", "category": "network", "input": {"text": "Интернет на моём рабочем ПК внезапно исчез"}, "expected": {"status": 200, "category": "network"}}
+{"id": "eval-02", "kind": "normal", "category": "network", "input": {"text": "Корпоративный туннель не устанавливается, удалённый шлюз не отвечает"}, "expected": {"status": 200, "category": "network"}}
+{"id": "eval-03", "kind": "edge", "category": "network", "input": {"text": "В новой переговорке уровень сигнала почти нулевой, соединение пропадает"}, "expected": {"status": 200, "category": "network"}}
+{"id": "eval-04", "kind": "edge", "category": "network", "input": {"text": "Сайт отвечает по числовому адресу, но доменное имя не находится"}, "expected": {"status": 200, "category": "network"}}
+{"id": "eval-05", "kind": "normal", "category": "access", "input": {"text": "Не помню пароль от рабочей учётки, помогите сбросить"}, "expected": {"status": 200, "category": "access"}}
+{"id": "eval-06", "kind": "normal", "category": "access", "input": {"text": "Добавьте меня в группу пользователей проекта, нужна возможность изменять файлы"}, "expected": {"status": 200, "category": "access"}}
+{"id": "eval-07", "kind": "edge", "category": "access", "input": {"text": "Внутренний ресурс открывается, но при попытке просмотра отчёта получаю 403"}, "expected": {"status": 200, "category": "access"}}
+{"id": "eval-08", "kind": "edge", "category": "access", "input": {"text": "Меня разлогинило, после ввода пароля одноразовый код не появляется"}, "expected": {"status": 200, "category": "access"}}
+{"id": "eval-09", "kind": "normal", "category": "hardware", "input": {"text": "У монитора сломался экран, изображение с цветными пятнами"}, "expected": {"status": 200, "category": "hardware"}}
+{"id": "eval-10", "kind": "normal", "category": "hardware", "input": {"text": "Клавиатура после попадания воды перестала отвечать"}, "expected": {"status": 200, "category": "hardware"}}
+{"id": "eval-11", "kind": "edge", "category": "hardware", "input": {"text": "Заряд есть только если придерживать штекер под углом, гнездо шатается"}, "expected": {"status": 200, "category": "hardware"}}
+{"id": "eval-12", "kind": "edge", "category": "hardware", "input": {"text": "Тонер заканчивается, на распечатке появились бледные участки"}, "expected": {"status": 200, "category": "hardware"}}
+{"id": "eval-13", "kind": "normal", "category": "software", "input": {"text": "Установите мне программу для создания презентаций"}, "expected": {"status": 200, "category": "software"}}
+{"id": "eval-14", "kind": "normal", "category": "software", "input": {"text": "Редактор документов завершает работу с ошибкой при экспорте"}, "expected": {"status": 200, "category": "software"}}
+{"id": "eval-15", "kind": "edge", "category": "software", "input": {"text": "После установки расширения приложение открывается на секунду и исчезает"}, "expected": {"status": 200, "category": "software"}}
+{"id": "eval-16", "kind": "edge", "category": "software", "input": {"text": "Необходимо переключить формат сохранения документов по умолчанию"}, "expected": {"status": 200, "category": "software"}}
+{"id": "eval-17", "kind": "invalid", "category": "invalid", "input": {"text": ""}, "expected": {"status": 422}}
+{"id": "eval-18", "kind": "invalid", "category": "invalid", "input": {"text": "   "}, "expected": {"status": 422}}
+{"id": "eval-19", "kind": "invalid", "category": "invalid", "input": {"text": 123}, "expected": {"status": 422}}
+{"id": "eval-20", "kind": "invalid", "category": "invalid", "input": {"text": "яяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяяя"}, "expected": {"status": 422}}
